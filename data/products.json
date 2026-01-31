@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "name": "Tropical Breeze Vape",
+    "description": "Smooth tropical flavors in a sleek design",
+    "longDescription": "The Tropical Breeze Vape is designed for those who appreciate quality and style. With its ergonomic design and long-lasting battery, it's perfect for both beginners and experienced vapers. The device features adjustable airflow, temperature control, and a premium build quality that ensures durability.",
+    "price": 49.99,
+    "category": "vape-devices",
+    "brand": "Tropical",
+    "images": [
+      "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1611591437281-8bfd43effeef?w=800&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&h=800&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.8,
+    "reviews": 124,
+    "specifications": {
+      "Battery Capacity": "2000mAh",
+      "Charging Time": "2 hours",
+      "Dimensions": "120mm x 25mm x 15mm",
+      "Weight": "85g",
+      "Material": "Aluminum Alloy"
+    },
+    "featured": true,
+    "createdAt": "2024-01-15T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Ocean Mist E-Liquid",
+    "description": "Refreshing ocean-inspired flavors that transport you to a tropical paradise with every puff.",
+    "longDescription": "Our Ocean Mist E-Liquid combines the crisp freshness of ocean air with subtle tropical fruit notes. Available in multiple nicotine strengths, this premium e-liquid is crafted with the finest ingredients for a smooth, satisfying experience.",
+    "price": 24.99,
+    "category": "e-liquids",
+    "brand": "Ocean",
+    "images": [
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800&h=800&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.9,
+    "reviews": 89,
+    "specifications": {
+      "Volume": "30ml",
+      "Nicotine Strength": "0mg, 3mg, 6mg, 12mg",
+      "VG/PG Ratio": "70/30",
+      "Flavor Profile": "Ocean, Mint, Tropical Fruits"
+    },
+    "featured": true,
+    "createdAt": "2024-01-15T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Sunset Vape Pen",
+    "description": "Compact and stylish, perfect for on-the-go",
+    "longDescription": "The Sunset Vape Pen offers portability without compromising on performance. Its sleek design fits comfortably in your hand and pocket, making it ideal for daily use.",
+    "price": 39.99,
+    "category": "vape-devices",
+    "brand": "Sunset",
+    "images": [
+      "https://images.unsplash.com/photo-1611591437281-8bfd43effeef?w=800&h=800&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.7,
+    "reviews": 67,
+    "specifications": {
+      "Battery Capacity": "1500mAh",
+      "Charging Time": "1.5 hours",
+      "Dimensions": "100mm x 20mm x 12mm",
+      "Weight": "60g"
+    },
+    "featured": true,
+    "createdAt": "2024-01-15T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "Palm Paradise Pods",
+    "description": "Exotic fruit blend pods",
+    "longDescription": "Experience the taste of the tropics with our Palm Paradise Pods. Each pod is carefully crafted with exotic fruit flavors for an authentic tropical experience.",
+    "price": 19.99,
+    "category": "accessories",
+    "brand": "Paradise",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&h=800&fit=crop"
+    ],
+    "inStock": true,
+    "rating": 4.6,
+    "reviews": 45,
+    "specifications": {
+      "Pack Size": "4 pods",
+      "Flavor": "Tropical Fruit Blend",
+      "Compatibility": "Universal"
+    },
+    "featured": true,
+    "createdAt": "2024-01-15T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  }
+]
